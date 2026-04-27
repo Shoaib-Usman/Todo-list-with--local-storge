@@ -1,0 +1,195 @@
+ @import url('https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&family=Playwrite+NZ+Basic:wght@100..400&display=swap');
+
+:root {
+    --bg: #121212;
+    --surface: #1E1E1E;
+    --surface-2: #2A2A2A;
+    --text: #EDEDED;
+    --text-muted: #9CA3AF;
+    --accent: #BB86FC;
+    --danger: #CF6679;
+    --border: #333333; 
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg);
+    height: 100vh;
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+    padding: 10px; 
+}
+#main-container {
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+h1 {
+    color: var(--accent);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    font-weight: 300;
+    text-align: center; 
+}
+
+#input-group {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    width: 100%;
+}
+
+#user-input {
+    flex: 1; 
+    padding: 5px 10px;
+    height: 35px;
+    background-color: var(--surface);
+    border: 0;
+    border-radius: 10px;
+    color: var(--text);
+    font-size: 15px;
+}
+
+#user-input:focus {
+    outline: 0;
+    border: 1px solid var(--surface-2);
+}
+
+#add-btn {
+    padding: 7px;
+    border-radius: 5px;
+    background: var(--accent);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 15px;
+    border: 0;
+    outline: 0;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#add-btn:hover {
+    transform: scale(1.05);
+    opacity: 0.8;
+}
+
+#todo-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+}
+
+.todo-items {
+    background-color: var(--surface-2);
+    color: var(--text);
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 15px;
+    gap: 15px;
+    word-wrap: break-word;
+    line-height: 1.4;
+    flex-wrap: wrap; 
+}
+
+.todo-text {
+    flex: 1; 
+    overflow-wrap: anywhere;
+    word-break: break-word;
+    min-width: 0; 
+}
+
+.btns {
+    display: flex;
+    gap: 8px;
+    flex-shrink: 0;
+    flex-wrap: wrap; 
+}
+
+.edit-btn {
+    color: var(--text);
+    background-color: var(--accent);
+    padding: 8px 12px;
+    border: 0;
+    border-radius: 10px;
+    font-family: "Playwrite NZ Basic";
+    font-weight: bold;
+    font-size: 12px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.edit-btn:hover {
+    opacity: 0.6;
+}
+
+.dlt-btn {
+    color: white;
+    background: linear-gradient(135deg, #FF416C, #FF4B2B);
+    padding: 8px 12px;
+    border: 0;
+    border-radius: 10px;
+    font-family: "Playwrite NZ Basic";
+    font-weight: bold;
+    font-size: 12px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.dlt-btn:hover {
+    opacity: 0.6;
+}
+
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 24px;
+    }
+    #user-input {
+        font-size: 14px;
+        height: 32px;
+    }
+    #add-btn {
+        font-size: 14px;
+        padding: 6px 10px;
+    }
+    .todo-items {
+        flex-direction: column; 
+        align-items: flex-start;
+    }
+    .btns {
+        width: 100%;
+        justify-content: flex-end;
+    }
+}
+
+@media (max-width: 400px) {
+    h1 {
+        font-size: 20px;
+    }
+    #user-input {
+        font-size: 13px;
+        height: 30px;
+    }
+    #add-btn {
+        font-size: 13px;
+        padding: 5px 8px;
+    }
+    .edit-btn, .dlt-btn {
+        font-size: 11px;
+        padding: 6px 10px;
+    }
+}
